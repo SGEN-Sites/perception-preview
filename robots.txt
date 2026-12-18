@@ -1,0 +1,3 @@
+# Design preview: kept out of search engines.
+User-agent: *
+Disallow: /
